@@ -8,4 +8,4 @@ If the types are available the following checks are being made.
 * Does the given arguments match the declared types of the method
 
 ### Returns
-* Does the return type match the method type
+* Does the return type match the method type (gets checked in BlockClosures too)
